@@ -78,15 +78,15 @@ body {
         grid-template-columns: repeat(3, 1fr);
     }
     #team {
-        grid-area: 1 / 2;
+        grid-area: 1 / 2 / 3 / 3;
     }
     #Supervisor {
-        grid-area: 2 / 1;
+        grid-area: 2 / 1 / 4 / 2;
     }
     #karma {
-        grid-area: 3 / 2;
+        grid-area: 3 / 2 / 5 / 3;
     }
     #calc {
-        grid-area: 2 / 3;
+        grid-area: 2 / 3 / 4 / 4;
     }
 }
