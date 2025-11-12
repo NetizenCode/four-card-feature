@@ -36,11 +36,11 @@ body {
     display: grid;
     grid-template-columns: auto;
     gap: 30px;
+    filter: drop-shadow(1px 1px 3px rgb(149, 137, 137));
     .card {
-        border: 1px solid;
-        border-radius: 10px;
+        border-radius: 4px;
         padding: 30px;
-        /* border-top: 3px solid red; */
+        background-color: hsl(0, 0%, 100%);
     }
     h3 {
         margin-top: 10px;
@@ -58,4 +58,16 @@ body {
     justify-content: flex-end;
     margin-top: 30px;
     margin-bottom: 20px;
+}
+#Supervisor {
+    border-top: 4px solid hsl(180, 62%, 55%);
+}
+#team {
+    border-top: 4px solid hsl(0, 78%, 62%);
+}
+#karma {
+    border-top: 4px solid hsl(34, 97%, 64%);
+}
+#calc {
+    border-top: 4px solid hsl(212, 86%, 64%);
 }
